@@ -53,7 +53,7 @@ Dataset files (not included in repo):
    ```bash
    mvn clean package   # or use IDE Build
    spark-submit --class assessedexercise.AssessedExercise target/<jarfile>.jar
-6.The application outputs an AssetRanking object containing the Top-5 assets.
+  6.The application outputs an AssetRanking object containing the Top-5 assets.
 
 Notes
 
